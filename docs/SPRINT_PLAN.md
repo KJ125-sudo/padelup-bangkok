@@ -81,7 +81,7 @@ Tasks:
 - Friends
 - Player cards
 - Rewards
-- Avatar placeholder
+- Avatar creator
 
 Exit criteria:
 
@@ -101,8 +101,8 @@ Tasks:
 - Join state
 - Mock ticket/booking ID
 - Add reminder mock
-- Group chat placeholder
-- Check-in placeholder
+- Group chat prototype
+- Check-in prototype
 
 Exit criteria:
 
@@ -122,7 +122,7 @@ Tasks:
 - Custom SVG pins
 - Game count badge
 - Court overlay cards
-- User location placeholder
+- Bangkok venue positioning
 
 Exit criteria:
 

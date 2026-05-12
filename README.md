@@ -133,11 +133,11 @@ app/
     index.tsx        # Games feed
     create.tsx       # Host game step flow
     profile.tsx      # You page
-    discover.tsx     # Placeholder
-    chat.tsx         # Placeholder
+    discover.tsx     # Redirects to Games; discovery lives in map toggle
+    chat.tsx         # Match chat prototype
   game/
-    [id].tsx         # Game detail
-    [id]/pay.tsx     # Payment split placeholder
+    [id].tsx         # Game detail and join flow
+    [id]/pay.tsx     # Payment split prototype
 
 src/
   components/        # Reusable UI components
@@ -264,16 +264,16 @@ Build:
 - Preferred court section
 - Game alerts toggle
 - Friends section
-- Player cards placeholder
-- Rewards section placeholder
-- Avatar placeholder
+- Player cards and profile detail modal
+- Rewards/progress summary
+- Avatar creator
 
 Replay flow:
 
 - User picks a past game
 - Previous court, duration, skill level, and player setup are carried forward
-- Only date/time needs to be changed
-- Default date/time should start from the nearest matching future slot
+- Replay is confirmed before a new local game is created
+- New replay games are added back into the Games feed
 
 Success criteria:
 
@@ -283,7 +283,7 @@ Success criteria:
 
 ---
 
-### Sprint 4 — Game detail, reminders, chat placeholders
+### Sprint 4 — Game detail, reminders, and chat prototype
 
 Goal: make individual game pages feel trustworthy and actionable.
 
@@ -291,11 +291,12 @@ Build:
 
 - Game detail screen
 - Player list/player cards for known players
-- Join game CTA
-- Mock confirmation ticket with unique booking ID
+- Multi-step join game CTA
+- Confirmation ticket with unique booking ID
 - Add-to-calendar/reminder mock CTA
-- Group chat placeholder once 2+ players are confirmed
-- Check-in placeholder for upcoming games
+- Group chat route once joined
+- Check-in action for upcoming joined games
+- Split preview and local confirmation state
 
 Do not build:
 
@@ -308,7 +309,7 @@ Success criteria:
 
 - Joining/creating a game gives the user confidence
 - Mock booking ticket looks credible
-- Future functionality has clear UI spaces
+- Future backend functionality has clear UI spaces
 
 ---
 
@@ -321,7 +322,7 @@ Build:
 - Toggle between list and map on Games page
 - Custom SVG court pins
 - Pin count badge showing number of games at that court
-- User location marker placeholder
+- Local demo map frame for Bangkok venues
 - Court overlay with game cards
 - Teal accent for map/location elements
 - Smooth cluster expand interaction, mocked if needed

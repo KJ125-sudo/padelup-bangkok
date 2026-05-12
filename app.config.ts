@@ -1,6 +1,10 @@
 import type { ExpoConfig } from 'expo/config';
 
-const config: ExpoConfig = {
+type PadelUpExpoConfig = ExpoConfig & {
+  newArchEnabled?: boolean;
+};
+
+const config: PadelUpExpoConfig = {
   name: 'PadelUp Bangkok',
   slug: 'padelup-bangkok',
   scheme: 'padelup',

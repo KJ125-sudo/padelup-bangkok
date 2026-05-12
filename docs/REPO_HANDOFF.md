@@ -9,9 +9,11 @@ This folder is designed to be the project root.
 - Claude instructions
 - Codex instructions
 - Dummy venue/player/game data
-- Zustand store skeleton
+- Zustand local prototype store
 - Styling tokens
-- Initial Games/Profile/Create placeholder screens
+- Games, Host, Chat, You, game detail, and split prototype screens
+- Current functional sweep in `docs/PROTOTYPE_FUNCTION_SWEEP.md`
+- Backend setup notes in `docs/BACKEND_SETUP.md`
 - Sprint documentation
 
 ## What is not included

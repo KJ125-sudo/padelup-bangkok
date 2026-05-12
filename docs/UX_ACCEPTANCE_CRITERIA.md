@@ -23,7 +23,7 @@
 - Upcoming and past games are distinct
 - Replay game action is easy to find
 - Preferred court and alerts feel useful
-- Friends/player cards/rewards have clear placeholder homes
+- Friends/player cards/rewards have clear prototype homes
 
 ## Map view
 

@@ -11,14 +11,20 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "^3.0.2",
     "@react-navigation/native": "latest",
+    "@supabase/supabase-js": "^2.105.4",
     "expo": "latest",
     "expo-router": "latest",
     "expo-status-bar": "latest",
-    "react": "latest",
-    "react-native": "latest",
-    "react-native-safe-area-context": "latest",
-    "react-native-screens": "latest",
+    "react": "19.2.0",
+    "react-dom": "^19.2.0",
+    "react-native": "0.83.6",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-url-polyfill": "^3.0.0",
+    "react-native-web": "^0.21.2",
     "zustand": "latest"
   },
   "devDependencies": {
